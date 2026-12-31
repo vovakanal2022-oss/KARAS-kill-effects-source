@@ -1,0 +1,37 @@
+{
+  "kill.shahed_left": {
+    "sounds": [
+      "karas_kill_effects:kill/shahed_left"
+    ]
+  },
+  "kill.shahed_right": {
+    "sounds": [
+      "karas_kill_effects:kill/shahed_right"
+    ]
+  },
+  "kill.ballistic": {
+    "sounds": [
+      "karas_kill_effects:kill/ballistic"
+    ]
+  },
+  "kill.fpv": {
+    "sounds": [
+      "karas_kill_effects:kill/fpv"
+    ]
+  },
+  "kill.karas": {
+    "sounds": [
+      "karas_kill_effects:kill/karas"
+    ]
+  },
+  "kill.shark": {
+    "sounds": [
+      "karas_kill_effects:kill/shark"
+    ]
+  },
+  "kill.tck": {
+    "sounds": [
+      "karas_kill_effects:kill/tck"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "local.killeffect.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["LevelRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

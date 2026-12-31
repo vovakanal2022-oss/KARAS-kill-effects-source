@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "karas_kill_effects",
+  "version": "1.0.0+mc26.3",
+  "name": "KARAS-kill-effects",
+  "description": "Client-side kill effects: Shahed drone, ballistic missile, FPV drone, giant carp, shark and a TCK van. Volumetric fire, debris, water splashes, automatic quality and a settings menu (key J). Made by the YouTube channel KARAS_VOVA.",
+  "authors": [
+    "YouTube: KARAS_VOVA"
+  ],
+  "license": "MIT",
+  "icon": "assets/karas_kill_effects/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "local.killeffect.Port26Client"
+    ],
+    "modmenu": [
+      "local.killeffect.KarasModMenu"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "karas_kill_effects.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "26.3",
+    "java": ">=25"
+  }
+}
